@@ -4,3 +4,5 @@
 --- For Mac
 vim.keymap.set("i", "jk", "<ESC>")
 vim.keymap.set("n", "QQ", "<CMD>q!<CR>")
+vim.keymap.set("n", "<C-j>", "<CMD>bn<CR>")
+vim.keymap.set("n", "<C-k>", "<CMD>bp<CR>")
