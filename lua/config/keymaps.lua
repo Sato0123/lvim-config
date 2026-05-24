@@ -3,6 +3,12 @@
 -- Add any additional keymaps here
 --- For Mac
 vim.keymap.set("i", "jk", "<ESC>")
+vim.keymap.set("i", "sd", "<ESC>")
 vim.keymap.set("n", "QQ", "<CMD>q!<CR>")
 vim.keymap.set("n", "<C-j>", "<CMD>bn<CR>")
 vim.keymap.set("n", "<C-k>", "<CMD>bp<CR>")
+vim.keymap.set("n", "<C-b>", "<CMD>bd<CR>")
+vim.keymap.set("n", "<C-/>", "gcc", { remap = true })
+vim.keymap.set("n", "<leader>doc", function()
+  require("neogen").generate()
+end, { desc = "Generate docstring" })
